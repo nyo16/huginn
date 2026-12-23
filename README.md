@@ -28,7 +28,7 @@ Add `huginn` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:huginn, "~> 0.6.0"}
+    {:huginn, "~> 0.6.1"}
   ]
 end
 ```
