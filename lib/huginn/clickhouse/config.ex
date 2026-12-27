@@ -195,11 +195,6 @@ defmodule Huginn.Clickhouse.Config do
   defp ssl_opts(false), do: nil
 
   defp ssl_opts(true) do
-    # The pool gates its verifying defaults behind
-    # `function_exported?(:public_key, :cacerts_get, 0)`, which reports false for
-    # a module that merely has not been loaded yet. Without forcing the load,
-    # `ssl: true` silently degrades to unverified TLS on a perfectly modern OTP.
-    Code.ensure_loaded?(:public_key)
     opts = GrpcConnectionPool.Config.default_production_ssl()
 
     # Fail closed: on an OTP without a system CA accessor the pool returns `[]`,
