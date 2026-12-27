@@ -1,5 +1,5 @@
 # mix_audit 2.1.5 applies Cowboy's < 2.16.0 range to Gun as well. The
-# advisory lists Gun < 2.4.0; gRPC 1.1 requires Gun ~> 2.7.0 here.
+# advisory lists Gun < 2.4.0; gRPC 1.2 requires Gun ~> 2.8.0 here.
 # https://github.com/advisories/GHSA-w4f7-4cxr-rv3c
 # Remove when mix_audit checks ranges per package. mix hex.audit has no ignores.
 GHSA-w4f7-4cxr-rv3c

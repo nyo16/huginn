@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.2] - 2026-12-27
+
+### Changed
+
+- Require gRPC 1.2 and `grpc_connection_pool` 0.6.x. The pool now notifies
+  `await_ready/2` callers as soon as a connection is ready instead of polling.
+  The Gun transport moves to 2.8.
+
 ## [0.6.1] - 2026-12-23
 
 ### Security
@@ -287,6 +295,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `ExecuteQueryWithStreamOutput`, `ExecuteQueryWithStreamIO`), connection
   pooling, password/JWT auth, query cancellation, and result parsing.
 
+[0.6.2]: https://github.com/nyo16/huginn/compare/v0.6.1...v0.6.2
 [0.6.1]: https://github.com/nyo16/huginn/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/nyo16/huginn/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/nyo16/huginn/compare/v0.4.0...v0.5.0
