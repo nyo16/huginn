@@ -1,7 +1,7 @@
 defmodule Huginn.MixProject do
   use Mix.Project
 
-  @version "0.6.2"
+  @version "0.6.3"
   @source_url "https://github.com/nyo16/huginn"
 
   def project do
@@ -33,8 +33,8 @@ defmodule Huginn.MixProject do
   defp deps do
     [
       {:grpc, "~> 1.2"},
-      {:grpc_connection_pool, "~> 0.6.0"},
-      {:mint, "~> 1.12 and >= 1.12.1"},
+      {:grpc_connection_pool, "~> 0.6.1"},
+      {:mint, "~> 1.12 and >= 1.12.2"},
       # Gun and Mint otherwise allow older Cowlib and HPAX releases.
       {:cowlib, "~> 2.24"},
       {:hpax, "~> 1.1 and >= 1.1.1"},
